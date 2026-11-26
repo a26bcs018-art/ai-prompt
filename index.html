@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Generator</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">✦</div>
+            <h1>AI Prompt Generator</h1>
+            <p>Create clear and effective prompts for AI tools</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Input Section -->
+            <section class="input-section">
+
+                <h2>Build Your Prompt</h2>
+                <p class="subtitle">
+                    Fill in the details below to create your prompt.
+                </p>
+
+                <!-- Role -->
+                <div class="form-group">
+                    <label for="role">Role</label>
+                    <input type="text" id="role"
+                        placeholder="e.g., Act as a Python teacher">
+                </div>
+
+                <!-- Task -->
+                <div class="form-group">
+                    <label for="task">Task</label>
+                    <textarea id="task"
+                        placeholder="What do you want the AI to do?"></textarea>
+                </div>
+
+                <!-- Context -->
+                <div class="form-group">
+                    <label for="context">Context</label>
+                    <textarea id="context"
+                        placeholder="Provide background information..."></textarea>
+                </div>
+
+                <!-- Constraints -->
+                <div class="form-group">
+                    <label for="constraints">Constraints</label>
+                    <textarea id="constraints"
+                        placeholder="Mention rules, word limits, difficulty level, etc."></textarea>
+                </div>
+
+                <!-- Output Format -->
+                <div class="form-group">
+                    <label for="format">Output Format</label>
+                    <input type="text" id="format"
+                        placeholder="e.g., Bullet points, table, paragraph">
+                </div>
+
+                <!-- Buttons -->
+                <div class="button-group">
+                    <button id="generateBtn" class="generate-btn">
+                        ✦ Generate Prompt
+                    </button>
+
+                    <button id="clearBtn" class="clear-btn">
+                        Clear All
+                    </button>
+                </div>
+
+            </section>
+
+            <!-- Output Section -->
+            <section class="output-section">
+
+                <h2>Generated Prompt</h2>
+                <p class="subtitle">
+                    Your prompt will appear here.
+                </p>
+
+                <div class="output-box">
+                    <textarea id="output"
+                        placeholder="Your generated prompt will appear here..."
+                        readonly></textarea>
+                </div>
+
+                <button id="copyBtn" class="copy-btn">
+                    Copy Prompt
+                </button>
+
+                <!-- Sample Prompt -->
+                <div class="sample-section">
+                    <h3>💡 Sample Prompt</h3>
+
+                    <div class="sample-box">
+                        <p>
+                            Act as a friendly Python teacher.
+                            Explain Python functions to a first-year college student
+                            who has no coding experience.
+                            Use simple English, provide one code example,
+                            and give two practice questions.
+                            Present the answer using headings and bullet points.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>Designed for students • Learn to create better AI prompts</p>
+        </footer>
+
+    </div>
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
